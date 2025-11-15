@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ErikCoding - Portfolio & Wizytówka</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Modern toast notification system -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <!-- Enlarged logo from 40px to 60px for better visibility -->
+                <img src="ErikCoding-LOGO-Black&White copy.png" alt="ErikCoding Logo" width="60px" height="60px">
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Start</a></li>
+                <li><a href="#about" class="nav-link">O mnie</a></li>
+                <li><a href="#services" class="nav-link">Usługi</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">
+                Witaj w <span class="gradient-text">ErikCoding</span>
+            </h1>
+            <p class="hero-subtitle fade-in-delay">
+                <span class="typing-text"></span>
+            </p>
+            <div class="hero-buttons fade-in-delay-2">
+                <a href="#portfolio" class="btn btn-primary">Zobacz Portfolio</a>
+                <a href="#contact" class="btn btn-secondary">Skontaktuj się</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">O mnie</h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h1>Cześć! Jestem Erik </h1>
+                    <br>
+                    <p>Jestem młodym, ambitnym web developerem, który dopiero zaczyna swoją przygodę z freelancingiem. Specjalizuję się w tworzeniu nowoczesnych, responsywnych stron internetowych dla firm i przedsiębiorców.</p>
+                    <p>Choć jestem na początku drogi, moja pasja do programowania i chęć ciągłego uczenia się pozwalają mi tworzyć wysokiej jakości rozwiązania. Wierzę, że każda firma, niezależnie od wielkości, zasługuje na profesjonalną obecność w internecie.</p>
+                    <p>Oferuję przystępne ceny i indywidualne podejście do każdego projektu. Mój cel to nie tylko stworzenie pięknej strony, ale także zapewnienie, że będzie ona skutecznie wspierać rozwój Twojego biznesu.</p>
+                </div>
+                <div class="skills" data-aos="fade-left">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>HTML</span>
+                            <span>98%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="98"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>CSS</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>JavaScript</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Responsive Designs</span>
+                            <span>98%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="98"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>UI/UX Design</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Usługi</h2>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon">🌐</div>
+                    <h3>Strony Internetowe</h3>
+                    <p>Tworzę nowoczesne, responsywne strony internetowe dostosowane do Twoich potrzeb biznesowych.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">📱</div>
+                    <h3>Kompatybilność</h3>
+                    <p>Każda strona jest kompatybilna między urządzeniami, zapewniając responsywny design na każdym z nich.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Tworzę intuicyjne interfejsy użytkownika, które zapewniają doskonałe doświadczenia.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">⚡</div>
+                    <h3>Optymalizacja</h3>
+                    <p>Optymalizuję wydajność stron, aby działały szybko i efektywnie.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">💬</div>
+                    <h3>Konsultacje</h3>
+                    <p>Oferuję profesjonalne konsultacje techniczne i strategiczne dla Twojego projektu, odpowiadając na Twoje każde pytanie.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon">🚀</div>
+                    <h3>Wdrożenia</h3>
+                    <p>Zapewniam kompleksowe wdrożenie i wsparcie techniczne dla Twojej strony internetowej.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Portfolio</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="portfolio-image">
+                        <img src="DHS.png" alt="Dream Hair Studio">
+                        <div class="portfolio-overlay">
+                            <h3>Dream Hair Studio</h3>
+                            <p>Strona zaprojektowana z myślą o prostocie i funkcjonalności, posiada swój własny system rezerwacji razem z panelem admina, w którym pokazują się wszystkie wiadomości oraz zapisane wizyty.</p>
+                            <a href="https://erikcoding.github.io/DreamHairStudio/" class="portfolio-link" target="_blank">Zobacz więcej →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-image">
+                        <img src="Bella-Beauty-logo.png" alt="Bella Beauty">
+                        <div class="portfolio-overlay">
+                            <h3>Bella Beauty</h3>
+                            <p>Strona zaprojektowana pod potrzeby salonu kosmetycznego, słuzaca jako schludna wizytówka internetowa.</p>
+                            <a href="https://erikcoding.github.io/ErikCoding/1beauty.html" class="portfolio-link" target="_blank">Zobacz więcej →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="portfolio-image">
+                        <img src="Ogrodnik-Pro.png" alt="Ogrodnik Pro">
+                        <div class="portfolio-overlay">
+                            <h3>Ogrodnik Pro</h3>
+                            <p>Strona internetowa stworzona pod potrzeby firmy ogrodniczej przedstawia bardzo schludny design, który przyciąga każde spojrzenie.</p>
+                            <a href="https://erikcoding.github.io/OgrodnikPro/" class="portfolio-link" target="_blank">Zobacz więcej →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="portfolio-image">
+                        <img src="Work-in-progress.png" alt="Work in progress">
+                        <div class="portfolio-overlay">
+                            <h3>Work in progress</h3>
+                            <p>New projects coming soon</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="portfolio-image">
+                        <img src="Pizzeria.jpg" alt="Pizzeria">
+                        <div class="portfolio-overlay">
+                            <h3>Pizzeria Bella-Vista</h3>
+                            <p>Strona internetowa przedstawia wizytówkę dla Pizzeri, która została zaprojektowana z dbałością o każdy szczegół</p>
+                            <a href="https://erikcoding.github.io/ErikCoding/2pizza.html" class="portfolio-link" target="_blank">Zobacz więcej →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="portfolio-image">
+                        <img src="Work-in-progress.png" alt="Work in progress">
+                        <div class="portfolio-overlay">
+                            <h3>Work in progress</h3>
+                            <p>New projects coming soon</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Skontaktuj się</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Porozmawiajmy o Twoim projekcie</h3>
+                    <p>Masz pomysł na projekt? Skontaktuj się ze mną, a razem stworzymy coś wyjątkowego!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>erikk777coding@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <h4>Telefon</h4>
+                                <p>+48 725 619 117</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <h4>Lokalizacja</h4>
+                                <p>Trójmiasto, Polska</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="sms:+48725619117" class="social-link">SMS</a>
+                        <a href="mailto:erikk777coding@gmail.com" class="social-link">E-Mail</a>
+                        <a href="https://www.instagram.com/erikcoding/" class="social-link" target="_blank">Instagram</a>                               
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" data-aos="fade-left">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Twoje imię" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Twój email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Temat">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Twoja wiadomość" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Wyślij wiadomość</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Improved footer logo styling and added hidden admin button -->
+                <div class="footer-logo">
+                    <img src="ErikCoding-LOGO-Black&White copy.png" alt="ErikCoding Logo">
+                </div>
+                <p>&copy; 2025 ErikCoding. Wszystkie prawa zastrzeżone.</p>
+                <!-- Hidden admin panel access button -->
+                <button class="admin-secret-btn" id="adminSecretBtn" title="Admin Panel">⚙️</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script type="module">
+        import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js';
+        import { getDatabase, ref, push, set } from 'https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js';
+
+        // Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyA42d3Z-R674olEaHHN0rwTacYthQlHJVQ",
+            authDomain: "erikcoding-22c99.firebaseapp.com",
+            databaseURL: "https://erikcoding-22c99-default-rtdb.europe-west1.firebasedatabase.app",
+            projectId: "erikcoding-22c99",
+            storageBucket: "erikcoding-22c99.firebasestorage.app",
+            messagingSenderId: "780555629519",
+            appId: "1:780555629519:web:8da8cc530f549837d558ba"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const database = getDatabase(app);
+
+        // Export to global scope for use in script.js
+        window.firebaseDB = database;
+        window.firebaseRef = ref;
+        window.firebasePush = push;
+        window.firebaseSet = set;
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
